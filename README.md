@@ -54,3 +54,6 @@ Le projet intègre le suivi via l'API **Google Search Console** pour auditer en 
 ## Compétences Transverses Démontrées (Soft Skills)
 * **Business Understanding :** Traduction des besoins de visibilité d'un client réel en solutions techniques chiffrées.
 * **Autonomie & DevOps :** Gestion complète du cycle de vie du produit (Achat domaine Safaricloud, routage DNS, déploiement Cloud Netlify).
+
+<img width="1900" height="915" alt="image" src="https://github.com/user-attachments/assets/eee7c972-fcd2-4bf7-b4e2-09c3a20a4f1f" />
+
